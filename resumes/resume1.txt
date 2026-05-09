@@ -1,0 +1,8 @@
+John Doe
+Python Developer
+
+Skills:
+Python, Pandas, NumPy, SQL, Machine Learning, GitHub, Streamlit
+
+Experience:
+Built ML projects using Scikit-learn and data analysis.

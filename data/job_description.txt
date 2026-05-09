@@ -1,0 +1,9 @@
+We are hiring a Python Developer / Data Analyst Intern.
+
+Required Skills:
+Python, Pandas, NumPy, SQL, Excel, Machine Learning, Scikit-learn, Data Analysis, Visualization, GitHub
+
+Responsibilities:
+Analyze data, build ML models, create reports, clean datasets, and present insights.
+
+Minimum experience: 0-1 years
